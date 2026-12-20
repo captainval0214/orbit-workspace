@@ -4,6 +4,7 @@ from alembic import command
 from alembic.config import Config
 from fastapi import FastAPI
 from fastapi import HTTPException
+from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 from sqlalchemy import text
 from sqlalchemy.exc import SQLAlchemyError
@@ -32,6 +33,10 @@ def create_app(database_url=None, migrate=True):
     root_app.include_router(pages)
     root_app.include_router(api)
     root_app.mount("/static", StaticFiles(directory=str(ROOT / "static")), name="static")
+
+    @root_app.get("/favicon.ico", include_in_schema=False)
+    def favicon():
+        return FileResponse(ROOT / "static" / "favicon.ico", media_type="image/vnd.microsoft.icon")
 
     @root_app.get("/healthz", include_in_schema=False)
     def health():

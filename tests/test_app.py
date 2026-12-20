@@ -39,6 +39,13 @@ class OrbitTests(unittest.TestCase):
         self.assertEqual(self.client.get("/healthz").json(), {"status": "ok"})
         self.assertEqual(self.client.get("/docs").status_code, 200)
 
+    def test_favicon_assets(self):
+        page = self.client.get("/").text
+        for path in ("/favicon.ico", "/static/favicon.svg", "/static/apple-touch-icon.png"):
+            with self.subTest(path=path):
+                self.assertIn(path, page)
+                self.assertEqual(self.client.get(path).status_code, 200)
+
     def test_task_lifecycle(self):
         self.assertEqual(len(self.client.get("/api/tasks", headers=self.headers).json()), 8)
         response = self.client.post("/api/tasks", headers=self.headers, json={"title": "Demo task"})
