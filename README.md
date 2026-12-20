@@ -4,6 +4,21 @@
 
 A full-stack portfolio workspace built with FastAPI, SQLAlchemy, SQLite, Alembic, Jinja, Bootstrap and vanilla JavaScript. Explore the overview, task board, calendar, delivery timeline, team, delivery insights and activity feed.
 
+## Screenshots
+
+![Orbit workspace overview](docs/screenshots/overview.png)
+
+<table>
+  <tr>
+    <td><strong>Task board</strong></td>
+    <td><strong>Delivery insights</strong></td>
+  </tr>
+  <tr>
+    <td><a href="docs/screenshots/board.png"><img src="docs/screenshots/board.png" alt="Orbit task board" width="420"></a></td>
+    <td><a href="docs/screenshots/insights.png"><img src="docs/screenshots/insights.png" alt="Orbit delivery insights" width="420"></a></td>
+  </tr>
+</table>
+
 ## Explore the demo
 
 - Create, edit, delete and move tasks on the board.
