@@ -1,5 +1,7 @@
 # Orbit Workspace
 
+[**Open live demo**](https://orbit-workspace-qrz4.onrender.com/board) | [Overview](https://orbit-workspace-qrz4.onrender.com/) | [Delivery insights](https://orbit-workspace-qrz4.onrender.com/insights)
+
 A full-stack portfolio workspace built with FastAPI, SQLAlchemy, SQLite, Alembic, Jinja, Bootstrap and vanilla JavaScript. Explore the overview, task board, calendar, delivery timeline, team, delivery insights and activity feed.
 
 ## Explore the demo
